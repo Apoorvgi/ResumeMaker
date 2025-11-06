@@ -31,9 +31,10 @@ const Home = () => {
         />
       )}
       {showComponent && currentTheme === "Theme4" && (
-        <BuilderArea
-          theme={<Theme4 componentRef={componentRef} themeData={themeData} />}
-        />
+        // <BuilderArea
+        //   theme={<Theme4 componentRef={componentRef} themeData={themeData} />}
+        // />
+        <ErrorPage />
       )}
       {showComponent && currentTheme === "Theme5" && <ErrorPage />}
       {}

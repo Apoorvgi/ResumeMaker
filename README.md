@@ -9,7 +9,7 @@ Welcome to our Resume Builder Website! Our website allows users to easily create
 - Dark mode for easy viewing
 - Image upload for profile picture
 
-![Star History Chart](https://api.star-history.com/svg?repos=imhardikdesai/Resume-Builder&type=Dat)
+![Star History Chart]
 
 ## Screenshots
 Here are some screenshots of the project to give you an idea of its features and functionality:
@@ -34,7 +34,7 @@ Here are some screenshots of the project to give you an idea of its features and
 ## Getting Started
 1. Clone this repository to your local machine
 ```bash
-git clone https://github.com/imhardikdesai/Resume-Builder.git
+git clone "PROJECT_GITHUB_REPO_URL"
 ```
 2. Navigate to the project directory
 ```bash
@@ -59,7 +59,7 @@ npm run start
 - [React HTML to PDF](https://www.npmjs.com/package/react-html-to-pdf)
 
 ### Authors
-- [Hardik Desai](http://hardikdesai.tech/)
+- [Sakshi Gupta]
 
 ### Contributions
 - We welcome contributions to our website. If you would like to contribute, please submit a pull request on our Github repository.

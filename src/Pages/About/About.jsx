@@ -3,12 +3,10 @@ import { Helmet } from 'react-helmet';
 
 const testimonials = [
     {
-        name: 'Hardik Desai',
-        role: 'Fronted Web Developer',
+        name: 'Sakshi Gupta',
+        role: 'BTECH Student',
         content:
             'A resume builder website is a web-based tool that allows users to create and customize a professional resume to their desired specifications. These websites typically provide templates for creating a resume.',
-        avatar:
-            'https://avatars.githubusercontent.com/u/87645745?v=4',
     }
 ];
 
@@ -88,16 +86,10 @@ export default function About() {
     return (
         <>
             <Helmet>
-                <title>About Us - Resume Builder</title>
+                <title>About Us</title>
                 <meta name="description" content="Learn more about the Resume Builder website and its mission to provide easy-to-use tools for creating professional resumes." />
                 <meta name="keywords" content="resume builder, about us, mission, professional resumes, tools" />
-                <meta name="author" content="Hardik Desai" />
-                <meta name="robots" content="index, follow" />
-                <meta property="og:title" content="About Us - Resume Builder" />
-                <meta property="og:description" content="Learn more about the Resume Builder website and its mission to provide easy-to-use tools for creating professional resumes." />
-                <meta property="og:image" content="https://avatars.githubusercontent.com/u/87645745?v=4" />
-                <meta property="og:url" content="https://quick-resume.netlify.app/about" />
-                <meta property="og:type" content="website" />
+                <meta name="author" content="Sakshi Gupta" />
             </Helmet>
             <Flex
                 textAlign={'center'}
