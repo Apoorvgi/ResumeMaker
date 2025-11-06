@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/ResumeMaker/static/css/main.ff639b96.css",
+    "main.js": "/ResumeMaker/static/js/main.1ee7aa1f.js",
+    "static/media/home-logo.png": "/ResumeMaker/static/media/home-logo.3452f3793afaa0470f77.png",
+    "index.html": "/ResumeMaker/index.html",
+    "main.ff639b96.css.map": "/ResumeMaker/static/css/main.ff639b96.css.map",
+    "main.1ee7aa1f.js.map": "/ResumeMaker/static/js/main.1ee7aa1f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ff639b96.css",
+    "static/js/main.1ee7aa1f.js"
+  ]
+}
